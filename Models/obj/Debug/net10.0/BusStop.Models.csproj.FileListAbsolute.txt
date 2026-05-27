@@ -1,0 +1,11 @@
+D:\Program\sharp\task3\task3\Models\bin\Debug\net10.0\BusStop.Models.deps.json
+D:\Program\sharp\task3\task3\Models\bin\Debug\net10.0\BusStop.Models.dll
+D:\Program\sharp\task3\task3\Models\bin\Debug\net10.0\BusStop.Models.pdb
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\BusStop.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\BusStop.Models.AssemblyInfoInputs.cache
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\BusStop.Models.AssemblyInfo.cs
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\BusStop.Models.csproj.CoreCompileInputs.cache
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\BusStop.Models.dll
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\refint\BusStop.Models.dll
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\BusStop.Models.pdb
+D:\Program\sharp\task3\task3\Models\obj\Debug\net10.0\ref\BusStop.Models.dll

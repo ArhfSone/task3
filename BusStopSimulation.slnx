@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/App/">
+    <Project Path="App/BusStop.App.csproj" />
+  </Folder>
+  <Folder Name="/Models/">
+    <Project Path="Models/BusStop.Models.csproj" />
+  </Folder>
+</Solution>
